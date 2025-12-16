@@ -13,6 +13,7 @@ import { Profile } from './screens/Profile';
 import { Settings } from './screens/Settings';
 import { Updates } from './screens/Updates';
 import { NotFound } from './screens/NotFound';
+import ModalPage from './screens/ModalPage';
 
 const HomeTabs = createBottomTabNavigator({
   screens: {
@@ -47,6 +48,12 @@ const HomeTabs = createBottomTabNavigator({
         ),
       },
     },
+    ModalPage: {
+      screen: ModalPage,
+      options: {
+        title: 'Modal'
+      }
+    }
   },
 });
 
